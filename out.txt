@@ -1,0 +1,122 @@
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.alchemain:reactor:war:0.1
+[WARNING] 'dependencies.dependency.version' for com.logentries:logentries-appender:jar is either LATEST or RELEASE (both of them are being deprecated) @ line 106, column 13
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] -----------------------< com.alchemain:reactor >------------------------
+[INFO] Building Reactor Messaging System 0.1
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:resolve (default-cli) @ reactor ---
+[INFO] 
+[INFO] The following files have been resolved:
+[INFO]    com.sun.jersey:jersey-json:jar:1.17.1:compile
+[INFO]    org.elasticsearch.plugin:parent-join-client:jar:5.6.15:compile
+[INFO]    org.apache.lucene:lucene-sandbox:jar:6.6.1:compile
+[INFO]    com.typesafe.akka:akka-actor_2.11:jar:2.3.2:compile
+[INFO]    aopalliance:aopalliance:jar:1.0:compile
+[INFO]    com.sun.jersey:jersey-core:jar:1.17.1:compile
+[INFO]    io.netty:netty-common:jar:4.1.13.Final:compile
+[INFO]    org.apache.httpcomponents:httpclient:jar:4.3.4:compile
+[INFO]    org.yaml:snakeyaml:jar:1.15:compile
+[INFO]    com.google.inject:guice:jar:3.0:compile
+[INFO]    io.netty:netty:jar:3.10.6.Final:compile
+[INFO]    commons-codec:commons-codec:jar:1.9:compile
+[INFO]    org.apache.lucene:lucene-grouping:jar:6.6.1:compile
+[INFO]    org.elasticsearch.client:elasticsearch-rest-client:jar:5.6.15:compile
+[INFO]    org.elasticsearch.plugin:transport-netty3-client:jar:5.6.15:compile
+[INFO]    com.carrotsearch:hppc:jar:0.7.1:compile
+[INFO]    com.fasterxml.jackson.jaxrs:jackson-jaxrs-json-provider:jar:2.3.5:compile
+[INFO]    org.elasticsearch.plugin:lang-mustache-client:jar:5.6.15:compile
+[INFO]    org.apache.httpcomponents:fluent-hc:jar:4.3.4:compile
+[INFO]    org.apache.logging.log4j:log4j-api:jar:2.11.1:compile
+[INFO]    org.elasticsearch.plugin:reindex-client:jar:5.6.15:compile
+[INFO]    com.typesafe:config:jar:1.2.0:compile
+[INFO]    org.apache.logging.log4j:log4j-core:jar:2.11.1:compile
+[INFO]    com.github.spullara.mustache.java:compiler:jar:0.9.3:compile
+[INFO]    org.apache.httpcomponents:httpasyncclient:jar:4.1.2:compile
+[INFO]    org.hdrhistogram:HdrHistogram:jar:2.1.9:compile
+[INFO]    com.github.fge:json-patch:jar:1.7:compile
+[INFO]    org.elasticsearch:jna:jar:4.4.0-1:compile
+[INFO]    io.netty:netty-codec-http:jar:4.1.13.Final:compile
+[INFO]    io.netty:netty-handler:jar:4.1.13.Final:compile
+[INFO]    asm:asm:jar:3.1:compile
+[INFO]    com.sun.jersey.contribs:jersey-guice:jar:1.17.1:compile
+[INFO]    org.apache.lucene:lucene-memory:jar:6.6.1:compile
+[INFO]    org.javassist:javassist:jar:3.18.1-GA:compile
+[INFO]    javax.ws.rs:jsr311-api:jar:1.1.1:compile
+[INFO]    com.fasterxml.jackson.core:jackson-core:jar:2.3.5:compile
+[INFO]    it.sauronsoftware.cron4j:cron4j:jar:2.2.5:compile
+[INFO]    org.locationtech.spatial4j:spatial4j:jar:0.6:compile
+[INFO]    javax.inject:javax.inject:jar:1:compile
+[INFO]    org.mongodb:mongo-java-driver:jar:2.11.3:compile
+[INFO]    org.apache.commons:commons-pool2:jar:2.0:compile
+[INFO]    com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.8.6:compile
+[INFO]    javax.servlet:servlet-api:jar:2.5:provided
+[INFO]    org.slf4j:log4j-over-slf4j:jar:1.7.5:compile
+[INFO]    com.github.fge:jackson-coreutils:jar:1.6:compile
+[INFO]    org.slf4j:jcl-over-slf4j:jar:1.7.5:compile
+[INFO]    org.hamcrest:hamcrest-core:jar:1.1:test
+[INFO]    io.netty:netty-codec:jar:4.1.13.Final:compile
+[INFO]    com.google.code.findbugs:jsr305:jar:2.0.1:compile
+[INFO]    org.elasticsearch:elasticsearch:jar:5.6.15:compile
+[INFO]    com.fasterxml.jackson.dataformat:jackson-dataformat-smile:jar:2.8.6:compile
+[INFO]    com.tdunning:t-digest:jar:3.0:compile
+[INFO]    com.vividsolutions:jts:jar:1.13:compile
+[INFO]    com.sun.jersey:jersey-servlet:jar:1.17.1:compile
+[INFO]    com.sun.jersey:jersey-server:jar:1.17.1:compile
+[INFO]    org.elasticsearch.plugin:transport-netty4-client:jar:5.6.15:compile
+[INFO]    org.elasticsearch.plugin:percolator-client:jar:5.6.15:compile
+[INFO]    ch.qos.logback:logback-classic:jar:1.6.3:compile
+[INFO]    org.apache.lucene:lucene-queryparser:jar:6.6.1:compile
+[INFO]    org.apache.lucene:lucene-spatial:jar:6.6.1:compile
+[INFO]    com.fasterxml.jackson.module:jackson-module-jaxb-annotations:jar:2.3.5:compile
+[INFO]    org.apache.httpcomponents:httpcore:jar:4.3.2:compile
+[INFO]    org.apache.lucene:lucene-spatial-extras:jar:6.6.1:compile
+[INFO]    com.fasterxml.jackson.dataformat:jackson-dataformat-cbor:jar:2.8.6:compile
+[INFO]    org.apache.lucene:lucene-backward-codecs:jar:6.6.1:compile
+[INFO]    org.slf4j:slf4j-api:jar:1.7.5:compile
+[INFO]    org.apache.lucene:lucene-suggest:jar:6.6.1:compile
+[INFO]    io.netty:netty-transport:jar:4.1.13.Final:compile
+[INFO]    org.apache.lucene:lucene-misc:jar:6.6.1:compile
+[INFO]    joda-time:joda-time:jar:2.10:compile
+[INFO]    com.github.fge:btf:jar:1.2:compile
+[INFO]    com.logentries:logentries-appender:jar:1.1.38:compile
+[INFO]    junit:junit:jar:4.10:test
+[INFO]    org.jongo:jongo:jar:1.0:compile
+[INFO]    org.elasticsearch:securesm:jar:1.2:compile
+[INFO]    com.github.fge:msg-simple:jar:1.1:compile
+[INFO]    com.fasterxml.jackson.core:jackson-annotations:jar:2.3.5:compile
+[INFO]    org.elasticsearch.client:transport:jar:5.6.15:compile
+[INFO]    ch.qos.logback:logback-core:jar:1.6.3:compile
+[INFO]    redis.clients:jedis:jar:2.6.2:compile
+[INFO]    org.apache.lucene:lucene-core:jar:6.6.1:compile
+[INFO]    org.apache.httpcomponents:httpcore-nio:jar:4.4.5:compile
+[INFO]    de.undercouch:bson4jackson:jar:2.2.3:compile
+[INFO]    com.nebhale.jsonpath:jsonpath:jar:1.2:compile
+[INFO]    org.apache.lucene:lucene-queries:jar:6.6.1:compile
+[INFO]    io.netty:netty-resolver:jar:4.1.13.Final:compile
+[INFO]    org.apache.lucene:lucene-highlighter:jar:6.6.1:compile
+[INFO]    com.fasterxml.jackson.core:jackson-databind:jar:2.3.5:compile
+[INFO]    com.fasterxml.jackson.jaxrs:jackson-jaxrs-base:jar:2.3.5:compile
+[INFO]    com.google.guava:guava:jar:15.0:compile
+[INFO]    net.sf.jopt-simple:jopt-simple:jar:5.0.2:compile
+[INFO]    org.apache.lucene:lucene-join:jar:6.6.1:compile
+[INFO]    io.netty:netty-buffer:jar:4.1.13.Final:compile
+[INFO]    org.apache.lucene:lucene-analyzers-common:jar:6.6.1:compile
+[INFO]    org.scala-lang:scala-library:jar:2.11.0:compile
+[INFO]    commons-logging:commons-logging:jar:1.1.3:compile
+[INFO]    com.google.inject.extensions:guice-servlet:jar:3.0:compile
+[INFO]    org.apache.lucene:lucene-spatial3d:jar:6.6.1:compile
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.042 s
+[INFO] Finished at: 2026-08-25T14:00:20Z
+[INFO] ------------------------------------------------------------------------
